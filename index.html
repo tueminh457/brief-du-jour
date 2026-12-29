@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brief du jour</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A daily creative brief, a small museum of art movements and symbols, film design studies, and a studio for album redesigns.">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><meta name="apple-mobile-web-app-title" content="Brief du jour">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header><a class="logo" href="#today">Brief du jour</a><nav aria-label="Pages"><a href="#today" data-n="today">Today</a><a href="#museum" data-n="museum">Museum</a><a href="#films" data-n="films">Films</a><a href="#studio" data-n="studio">Studio</a></nav></header>
+<main id="main" tabindex="-1"></main>
+<footer><details id="sync"><summary>Save to GitHub and sync your devices</summary><div>
+<div id="soff"><p>Your work is saved on this device. To see it on your phone and computer, sync it through private files in your own GitHub account. Do this once on each device.</p>
+<ol><li><a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Brief%20du%20jour" target="_blank" rel="noopener">Make a key on GitHub</a>. Keep only “gist” ticked. If you still have your Petite pomme key, you can use that one.</li><li>Copy the key and paste it here.</li></ol>
+<label>GitHub key<input id="skey" type="password" autocomplete="off" placeholder="ghp_…"></label><button class="go" data-a="son">Start syncing</button>
+<p class="sm">The key stays on this device and is only sent to GitHub. The files are unlisted, so anyone given an exact link could open them.</p></div>
+<div id="sonn" hidden class="row"><button class="go" data-a="snow">Sync now</button><button data-a="soffb">Stop syncing on this device</button></div>
+<p id="sst" role="status"></p></div></details>
+<p class="sm">Paintings and photos come from Wikipedia and are free to use. Tap a picture for its source. Film palettes are an interpretation, not sampled from the films. Film stills and album covers are copyrighted, so they are linked instead of shown.</p></footer>
+<div id="toast" role="status" hidden><span></span><button hidden>Undo</button></div>
+<script src="data.js"></script><script src="data2.js"></script><script src="art.js"></script><script src="app.js"></script>
+</body>
+</html>
