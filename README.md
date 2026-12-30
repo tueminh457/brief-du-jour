@@ -10,4 +10,6 @@ A daily creative brief, a small museum of art movements and symbols, film design
 
 Work is saved in the browser. To sync devices, open "Save to GitHub and sync your devices" at the bottom of the page and add a GitHub key that has only the `gist` permission. Never commit that key.
 
-Pictures in the museum are loaded from Wikipedia, free-licensed or public domain only.
+Pictures load from Wikimedia Commons, free-licensed or public domain only. They are listed in `pics.js` and credited on the `#credits` page.
+
+When a script or `style.css` changes, raise the `?v=` number in `index.html` so browsers fetch the new one.
